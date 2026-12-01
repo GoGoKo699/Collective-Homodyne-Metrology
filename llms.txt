@@ -1,0 +1,13 @@
+# Collective Homodyne Metrology
+
+> Error-corrected common-frequency sensing under independent amplitude damping. The interface is one coherently collected spatial homodyne mode with zero-delay feedback.
+
+- [Overview](README.md): main results, assumptions, study and reproduction.
+- [Code theorem](science/feedback-code.md): physical model, feedback-averaged jump, exact code and recovery, Ramsey readout, spectral upper bound.
+- [Measurement converses](science/counting-converse.md): adaptive undisplaced counting with instantaneous spatial mixing, and coherent access to one fixed local port.
+- [Efficiency and cadence](science/efficiency-and-cadence.md): coherent-access efficiency converse, explicit logical dephasing and sufficient recovery spacing.
+- [Prior work](references/RELATED_WORK.md): imported methods and comparison of access and estimation targets.
+- [Learning](learning/README.md): filtering and feedback anchor, 30 milestones and finite worked example.
+- [Verification](verification/README.md): run commands and the scope of the finite checks.
+
+The one-receiver budget includes coherent optical paths from all emitters. The counting theorem does not cover temporally coherent processing or displaced detection. Fisher information concerns local frequency estimation; finite-delay analog feedback and overhead-optimal recovery are separate physical questions.
