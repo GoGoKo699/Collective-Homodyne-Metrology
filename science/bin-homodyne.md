@@ -51,8 +51,8 @@ Let $`v`$ be the inner product of recovered branch B with displaced, recovered b
 ```math
 \frac{v(\omega)}{E}
 =\frac{3+\bar z}{4}\left(\frac{1+z}{2}+\frac{pg}{4}\right)
-\frac{p(z-1)\bar g}{8}
-\frac{p}{4}\left(1-\frac{p|g|^2}{4}\right).
++\frac{p(z-1)\bar g}{8}
++\frac{p}{4}\left(1-\frac{p|g|^2}{4}\right).
 ```
 
 In particular, with $`r=\sqrt{1-p}`$ and $`\mu=p^{-1}\int_0^h s\gamma e^{-\gamma s}\,ds`$,
