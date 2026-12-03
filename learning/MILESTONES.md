@@ -13,7 +13,7 @@ The [filtering bridge](FILTERING_BRIDGE.md) gives the section and page locators 
 | [M10](#m10-error-correction-with-a-reference)–[M12](#m12-the-complete-sensing-model) | Correction and the metrological comparison |
 | [M13](#m13-the-balanced-spatial-mode)–[M22](#m22-terminal-ramsey-readout) | Receiver, corrected code and logical readout |
 | [M23](#m23-the-complete-counting-instrument)–[M26](#m26-the-information-separation) | Adaptive counting bound and separation |
-| [M27](#m27-resources-for-the-balanced-mode)–[M30](#m30-the-complete-metrological-comparison) | Resources, efficiency and scope |
+| [M27](#m27-resources-for-the-balanced-mode)–[M30](#m30-the-complete-metrological-comparison) | Resources, efficiency, finite bins and scope |
 
 ## Background and preliminaries
 
@@ -299,22 +299,22 @@ The [filtering bridge](FILTERING_BRIDGE.md) gives the section and page locators 
 
 **Conceptual connection and sources.** The efficiency window scales as $`1/n`$ and the sufficient recovery spacing as $`1/n^2`$ in the stated bounded-dephasing regime. [Efficiency and cadence](../science/efficiency-and-cadence.md)
 
-### M29 The one-local-port limit
+### M29 One homodyne value per bin
 
-**Central question.** How do the two access limits differ?
+**Central question.** How can one quadrature value replace continuous drive feedback?
 
-**Understanding target.** Distinguish complete spatially mixed count records from coherent access to one fixed physical port. State where temporal interference is allowed.
+**Understanding target.** Derive the endpoint phase from an imaginary displacement of the matched temporal mode. Identify how one auxiliary qubit per probe lets the decoder align the vacuum and single-photon components.
 
-**Dependencies and story role.** [M12](#m12-the-complete-sensing-model), [M23](#m23-the-complete-counting-instrument)–[M26](#m26-the-information-separation). Read the quantifiers of the converse.
+**Dependencies and story role.** [M13](#m13-the-balanced-spatial-mode), [M22](#m22-terminal-ramsey-readout), [M28](#m28-efficiency-and-correction-spacing). Move from the fast-correction argument to an exact bin.
 
-**Conceptual connection and sources.** A balanced spatial mode uses every path even when just one scalar current is read. [Counting proof](../science/counting-converse.md)
+**Conceptual connection and sources.** The one-site overlap loses visibility at order $`(\gamma h)^2`$, and the logical Ramsey experiment multiplies it across sites and bins. [Finite-bin response](../science/bin-homodyne.md#exact-ramsey-response)
 
 ### M30 The complete metrological comparison
 
 **Central question.** What changes when a receiver can measure a field quadrature?
 
-**Understanding target.** Reconstruct the experiment from the spatial projection, the effective error set, the code gap and the counting compensation. State the regime for comparing their scaling.
+**Understanding target.** Compare the original two-tag carrier with the bin protocol. Explain why equal mean hidden counts leave the two-photon counts distinguishable, and identify the optical and quantum resources behind the two cadence statements. Distinguish both from the time-local counting and one-local-port bounds.
 
-**Dependencies and story role.** [M13](#m13-the-balanced-spatial-mode)–[M29](#m29-the-one-local-port-limit). Integrate mechanism, cost and scope.
+**Dependencies and story role.** [M13](#m13-the-balanced-spatial-mode)–[M29](#m29-one-homodyne-value-per-bin). Integrate mechanism, cost and scope.
 
-**Conceptual connection and sources.** The comparison depends on the form of environmental information made available to feedback and recovery. [Model](../science/feedback-code.md#model-and-claim) · [Feedback code](../science/feedback-code.md) · [Counting proof](../science/counting-converse.md)
+**Conceptual connection and sources.** The field access, bin controls and auxiliary qubits determine what the terminal qubit retains. [Hidden photons](../science/bin-homodyne.md#two-hidden-photons-distinguish-the-original-carrier) · [Counting proof and one-local-port limit](../science/counting-converse.md)

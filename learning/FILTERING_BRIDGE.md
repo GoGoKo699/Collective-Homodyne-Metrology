@@ -24,6 +24,8 @@ The innovation $`dW_t`$ has variance $`dt`$. The $`dt`$-order conditional mean a
 
 In the counting branch let $`K_t`$ be the sum of all detector counts. Passive spatial mixing is a unitary change of basis among the jump operators $`L_\mu`$. Their joint intensity operator stays $`\sum_\mu L_\mu^\dagger L_\mu=\gamma N`$, where $`N`$ is the excitation number and the frequency multiplies $`N`$. The conditional prediction for the total count increment is $`\gamma\mathrm{Tr}(\rho_t N)\,dt`$. In a dilation, the project assigns a separate phase to each count flag to cancel the corresponding predictable part of the *parameter derivative*. The martingale analogy explains the subtraction. The operator calculation in the [counting converse](../science/counting-converse.md) proves the bound for adaptive controls and a terminal quantum memory.
 
+In the [finite-bin receiver](../science/bin-homodyne.md), the quadrature samples are weighted by the nominal photon waveform and combined into a scalar available at the boundary. The controller uses that scalar to shift the phase of the logical qubit. The displacement identity in the exact bin proof makes the link to the anchor's order of measurement and control.
+
 ## Follow the steps supplied by this project
 
 1. Form one balanced spatial mode with coefficient $`1/\sqrt n`$ on each local output. Keep the other $`n-1`$ modes in the residual error set. Their squared operators still account for the original total decay when combined with the balanced mode.
