@@ -17,10 +17,11 @@ Thus a spacing of order $`n^{-1}`$ suffices for this protocol. A single-bin phot
 Within a free bin, let $`p=1-e^{-\gamma h}`$ and $`z=e^{-(\gamma/2+i\omega)h}`$. The exact single-emitter vacuum isometry is
 
 ```math
- |0\rangle\mapsto |0\rangle|\mathrm{vac}\rangle,\qquad
- |1\rangle\mapsto z|1\rangle|\mathrm{vac}\rangle+\sqrt p\,|0\rangle|1_{f_\omega}\rangle,
- \qquad
- f_\omega(s)=\sqrt{\gamma/p}\,e^{-(\gamma/2+i\omega)s}\quad(0\le s\le h).
+\begin{aligned}
+ |0\rangle &\mapsto |0\rangle|\mathrm{vac}\rangle,\\
+ |1\rangle &\mapsto z|1\rangle|\mathrm{vac}\rangle+\sqrt p\,|0\rangle|1_{f_\omega}\rangle,\\
+ f_\omega(s)&=\sqrt{\gamma/p}\,e^{-(\gamma/2+i\omega)s}\quad(0\le s\le h).
+\end{aligned}
 ```
 
 For the balanced spatial row, measure $`X=a+a^\dagger`$ in the nominal temporal mode $`f_0`$, with vacuum variance one. A homodyne current integrated against $`f_0`$ yields this scalar. Apply the following operations in every bin.
