@@ -42,3 +42,7 @@ The two eigenvalues of the compressed $`N`$ are $`1`$ and $`1/2`$. Prepare the e
 A logical $`Y`$ measurement at operating point $`\omega=0`$ has probabilities $`p_\pm=(1\pm\sin(\omega t/2))/2`$. Their Fisher information is $`t^2/4`$, equal to the terminal-state quantum Fisher information. A phase offset in the readout gives the same local calculation about another reference frequency.
 
 At two emitters the full counting converse gives $`F_Q\leq 8t/\gamma`$ for any allowed count protocol, including adaptive passive spatial mixing. This example demonstrates the mechanism at small $`n`$. The many-emitter separation compares a guarantee $`n^2t^2/16`$ with the bound $`4nt/\gamma`$, so the guarantee strictly exceeds the counting bound when $`n\gamma t>64`$. The two-emitter realization uses both optical paths, feedback on both probes, two tag qubits and a joint recovery.
+
+## Calculate a finite-bin visibility
+
+For the [endpoint protocol](../science/bin-homodyne.md), take eight emitters, $`\gamma=T=1`$ in the chosen units, and 20 bins of length $`h=0.05`$. The decay probability is $`p\approx0.04877`$. The exact site response has nominal overlap $`v(0)\approx0.999458`$ and phase slope of absolute value $`0.012574`$. Multiplying across eight sites and 20 bins gives terminal visibility $`|v(0)|^{160}\approx0.91689`$. The terminal binary Fisher information is about 3.403, compared with 4 from the continuous-feedback code in its fast-correction limit. The endpoint experiment uses eight auxiliary qubits, the logical qubit and one scalar per bin.
